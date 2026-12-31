@@ -1,0 +1,57 @@
+{
+    "daily_trend": [
+        "Date",
+        "SKY_NSE",
+        "SKY_MCX",
+        "SKY_BSE",
+        "SKY_NCOM",
+        "SKY_Trade",
+        "SKY_Clients",
+        "SKY_Login",
+        "GPKT_NSE",
+        "GPKT_MCX",
+        "GPKT_BSE",
+        "GPKT_NCOM",
+        "GPKT_Trade",
+        "GPKT_Clients",
+        "GPKT_Login",
+        "Total_Orders"
+    ],
+    "monthly_trend": [
+        "Month",
+        "SKY_NSE",
+        "SKY_MCX",
+        "SKY_BSE",
+        "SKY_NCOM",
+        "SKY_Trade",
+        "SKY_Clients",
+        "GPKT_NSE",
+        "GPKT_MCX",
+        "GPKT_BSE",
+        "GPKT_NCOM",
+        "GPKT_Trade",
+        "GPKT_Clients",
+        "Total_Orders"
+    ],
+    "prod_breakdown": [
+        "Month",
+        "Platform",
+        "Product",
+        "NSE",
+        "MCX",
+        "BSE",
+        "NCOM",
+        "Trade",
+        "Clients"
+    ],
+    "seg_breakdown": [
+        "Month",
+        "EQ",
+        "F&O",
+        "MCX",
+        "BSE",
+        "BFO",
+        "NCOM",
+        "Total"
+    ]
+}

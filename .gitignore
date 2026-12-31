@@ -1,0 +1,12 @@
+# Python & virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local trade data & cached pickles
+*.pkl
+*.xlsm
+*.xlsx
+.env
+.streamlit/secrets.toml
